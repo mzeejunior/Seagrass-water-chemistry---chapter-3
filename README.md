@@ -8,7 +8,7 @@ This work is Chapter 3 of the PhD thesis of Ahmed H. Mohamed (Edinburgh Napier U
 
 **The data are not included in this version.** The logger and enclosure data will be added in a new release when the paper is accepted. Until then the scripts show how the analysis was done, but they cannot be run.
 
-The map layers used for Figure 1 belong to other providers and are not included. Seagrass distribution from World Conservation Monitoring Centre (WCMC - 2016 Sentinel-2 map); marine protected area boundaries from the World Database on Protected Areas (UNEP-WCMC and IUCN). 
+The map layers used for Figure 1 belong to other providers and are not included. Seagrass distribution from World Conservation Monitoring Centre (WCMC - 2016 Sentinel-2 map); marine protected area boundaries from the World Database on Protected Areas (UNEP-WCMC and IUCN). Sea boundaries from the IHO Sea Areas, version 3 (Flanders Marine Institute, marineregions.org).
 
 ## Folder layout
 
@@ -68,7 +68,7 @@ Code: MIT License. Tables and figures: CC BY 4.0.
 
 ## How to cite
 
-> Mohamed, A. H., Diele, K., Fusi, M., Huxham, M. ([year]). Seagrass effects on pH and dissolved oxygen under tidal exchange in Kenya: R code and results. Zenodo. https://doi.org/[DOI for all versions]
+> Mohamed, A. H., Diele, K., Fusi, M., Huxham, M. (2006). Seagrass effects on pH and dissolved oxygen under tidal exchange in Kenya: R code and results. Zenodo. https://doi.org/[DOI to be added]
 
 ## Contact
 
