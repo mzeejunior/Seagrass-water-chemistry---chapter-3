@@ -68,7 +68,7 @@ Code: MIT License. Tables and figures: CC BY 4.0.
 
 ## How to cite
 
-> Mohamed, A. H., Diele, K., Fusi, M., Huxham, M. (2006). Seagrass effects on pH and dissolved oxygen under tidal exchange in Kenya: R code and results. Zenodo. https://doi.org/[DOI to be added]
+> Mohamed, A. H., Diele, K., Fusi, M., Huxham, M. (2026). Seagrass effects on pH and dissolved oxygen under tidal exchange in Kenya: R code and results. Zenodo. DOI to be added
 
 ## Contact
 
