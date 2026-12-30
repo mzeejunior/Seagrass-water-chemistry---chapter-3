@@ -1,0 +1,6 @@
+location,habitat,days,days_any_below2,days_any_below4,mean_hours_below4,median_hours_below4
+gazi,bare,119,1,47,0.7836134453781513,0
+gazi,seagrass,119,4,43,0.9789915966386554,0
+shimoni,bare,55,2,14,1.0818181818181818,0
+shimoni,seagrass,55,5,9,0.7045454545454546,0
+lamu,seagrass,39,2,8,0.2564102564102564,0

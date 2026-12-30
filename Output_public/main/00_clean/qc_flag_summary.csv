@@ -1,0 +1,7 @@
+series,n_rows,ph_missing,ph_edge,ph_range,ph_spike,ph_excluded,ph_kept,do_missing,do_edge,do_range,do_spike,do_excluded,do_kept,temp_missing,temp_edge,temp_range,temp_spike,temp_kept
+gazi_bare,14689,0,104,0,3,0,14582,0,104,26,3,2841,11750,0,104,0,0,14585
+shimoni_bare,7949,0,104,0,1,0,7844,0,104,0,2,0,7843,0,104,0,0,7845
+lamu_bare,3924,0,104,0,0,0,3820,3924,0,0,0,0,0,0,104,0,0,3820
+gazi_seagrass,14689,0,104,0,4,0,14581,0,104,0,5,3033,11560,0,104,0,0,14585
+shimoni_seagrass,7949,0,104,0,1,2545,5308,0,104,0,2,2545,5307,0,104,0,0,7845
+lamu_seagrass,3924,0,104,0,0,0,3820,0,104,0,0,0,3820,0,104,0,0,3820

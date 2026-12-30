@@ -1,0 +1,6 @@
+location,habitat,nights,nights_do_fell,pct_nights_do_rose,median_dph_do_rose,night_n,night_slope,night_lo,night_hi,night_r,morning_n,morning_slope,morning_lo,morning_hi,morning_r,respiration_slope_min,respiration_slope_max,unadjusted_slope_min,unadjusted_slope_max
+gazi,bare,121,83,31.405,0.121,83,0.077,0.061,0.107,0.724,122,0.026,0.001,0.05,0.198,0.067,0.084,0.059,0.071
+gazi,seagrass,118,83,29.661,0.122,83,0.077,0.061,0.096,0.762,120,0.029,0.005,0.053,0.22,0.067,0.084,0.059,0.071
+shimoni,bare,82,78,4.878,0.01,78,0.003,-0.006,0.029,0.048,81,0.016,-0.006,0.034,0.236,0.048,0.06,0.043,0.051
+shimoni,seagrass,55,51,7.273,-0.004,51,0.047,0.018,0.066,0.502,55,0.038,0.026,0.056,0.546,0.048,0.06,0.043,0.051
+lamu,seagrass,40,40,0,NA,40,0.012,0.002,0.045,0.375,39,0.041,0.031,0.049,0.856,0.056,0.071,0.05,0.06

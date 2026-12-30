@@ -1,0 +1,31 @@
+location,habitat,class,n,pct,run
+gazi,bare,< 2 mg/L,1,0,main
+gazi,bare,2 to 4 mg/L,372,3.3,main
+gazi,bare,4 mg/L or above,11049,96.7,main
+gazi,seagrass,< 2 mg/L,17,0.1,main
+gazi,seagrass,2 to 4 mg/L,449,3.9,main
+gazi,seagrass,4 mg/L or above,10958,95.9,main
+shimoni,bare,< 2 mg/L,9,0.2,main
+shimoni,bare,2 to 4 mg/L,229,4.3,main
+shimoni,bare,4 mg/L or above,5040,95.5,main
+shimoni,seagrass,< 2 mg/L,7,0.1,main
+shimoni,seagrass,2 to 4 mg/L,148,2.8,main
+shimoni,seagrass,4 mg/L or above,5124,97.1,main
+lamu,seagrass,< 2 mg/L,10,0.3,main
+lamu,seagrass,2 to 4 mg/L,30,0.8,main
+lamu,seagrass,4 mg/L or above,3704,98.9,main
+gazi,bare,< 2 mg/L,1006,7,no_exclusions
+gazi,bare,2 to 4 mg/L,756,5.2,no_exclusions
+gazi,bare,4 mg/L or above,12705,87.8,no_exclusions
+gazi,seagrass,< 2 mg/L,92,0.6,no_exclusions
+gazi,seagrass,2 to 4 mg/L,589,4.1,no_exclusions
+gazi,seagrass,4 mg/L or above,13810,95.3,no_exclusions
+shimoni,bare,< 2 mg/L,10,0.1,no_exclusions
+shimoni,bare,2 to 4 mg/L,265,3.4,no_exclusions
+shimoni,bare,4 mg/L or above,7499,96.5,no_exclusions
+shimoni,seagrass,< 2 mg/L,23,0.3,no_exclusions
+shimoni,seagrass,2 to 4 mg/L,227,2.9,no_exclusions
+shimoni,seagrass,4 mg/L or above,7525,96.8,no_exclusions
+lamu,seagrass,< 2 mg/L,10,0.3,no_exclusions
+lamu,seagrass,2 to 4 mg/L,30,0.8,no_exclusions
+lamu,seagrass,4 mg/L or above,3704,98.9,no_exclusions
