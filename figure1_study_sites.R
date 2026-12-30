@@ -99,7 +99,7 @@ pl_lamu <- tibble::tribble(
   "Pate",                41.000673, -2.134726, "plain",
   "Siyu",                41.06609,  -2.113599, "plain",
   "Faza",                41.10651,  -2.06571,  "plain",
-  "Indian\nOcean",       41.16,     -2.27,     "italic"
+  "Indian\nOcean",       41.16,     -2.235,    "italic"
 )
 pl_gazi <- tibble::tribble(
   ~name,          ~lon,      ~lat,      ~face,
@@ -127,7 +127,7 @@ p_gazi <- zoom_map("Gazi", "Gazi Bay",
 
 p_shim <- zoom_map("Shimoni", "Shimoni",
                    xlim = c(39.25, 39.50), ylim = c(-4.75, -4.50), mpa = mpa_shim,
-                   places = pl_shim, scale_loc = "bl",
+                   places = pl_shim, scale_loc = "br",
                    x_breaks = c(39.30, 39.38, 39.46), y_breaks = c(-4.70, -4.60, -4.52))
 
 # Overview panel (Kenya) with an Africa locator -------------------------
@@ -144,17 +144,18 @@ p_kenya <- ggplot() +
                aes(x = lon, y = lat, xend = lab_lon - 0.1, yend = lab_lat),
                colour = "grey20", linewidth = 0.4) +
   geom_sf(data = sites_sf, aes(shape = "Study site"),
-          size = 2.8, fill = "red", colour = "black", stroke = 0.9) +
+          size = 2.8, fill = "red", colour = "black", stroke = 0.9,
+          show.legend = FALSE) +
   geom_text(data = site_labels, aes(lab_lon, lab_lat, label = label),
             hjust = 0, size = lab_size, fontface = "bold") +
   annotate("text", x = 37.8, y = 1.0, label = "KENYA",
            size = lab_size + 1, fontface = "bold", colour = "grey30") +
-  annotate("text", x = 43.1, y = -2.7, label = "Indian\nOcean",
+  annotate("text", x = 45.1, y = -3.1, label = "Indian\nOcean",
            size = lab_size, fontface = "italic", lineheight = 0.9) +
   annotation_north_arrow(location = "bl", which_north = "true",
                          height = unit(1, "cm"), width = unit(1, "cm"),
                          style = north_arrow_fancy_orienteering(text_size = 8)) +
-  coord_sf(xlim = c(33.5, 44.5), ylim = c(-6.0, 5.5), expand = FALSE) +
+  coord_sf(xlim = c(33.5, 46.5), ylim = c(-6.0, 5.5), expand = FALSE) +
   scale_x_continuous(breaks = c(34, 38, 42)) +
   scale_y_continuous(breaks = c(-4, 0, 4)) +
   scales_legend +
